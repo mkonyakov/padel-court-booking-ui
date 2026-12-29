@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Padel Court Booking UI - Vanilla JS Widget</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <main class="wrap">
+    <header class="top">
+      <div>
+        <span class="kicker">VANILLA JS · ZERO DEPENDENCIES</span>
+        <h1>Бронирование падел-кортов со сплитом оплаты</h1>
+      </div>
+      <button type="button" class="theme-btn" id="themeBtn" aria-label="Сменить тему">Тёмная тема</button>
+    </header>
+
+    <section class="grid">
+      <div class="card">
+        <h2>1. Выберите корт</h2>
+        <div class="courts" id="courtsGrid"></div>
+
+        <h2 style="margin-top:22px;">2. Время (60 мин)</h2>
+        <div class="slots" id="slotsGrid"></div>
+
+        <h2 style="margin-top:22px;">3. Разделить оплату</h2>
+        <div class="split-row" id="splitRow">
+          <button type="button" class="pill" data-split="1">1 игрок</button>
+          <button type="button" class="pill" data-split="2">Вдвоём</button>
+          <button type="button" class="pill active" data-split="4">Вчетвером</button>
+        </div>
+      </div>
+
+      <aside class="card summary">
+        <span class="kicker">ДЕТАЛИ БРОНИРОВАНИЯ</span>
+        <dl class="rows">
+          <div><dt>Корт</dt><dd id="sumCourt">-</dd></div>
+          <div><dt>Покрытие</dt><dd id="sumType">-</dd></div>
+          <div><dt>Время</dt><dd id="sumSlot">-</dd></div>
+          <div><dt>Полная цена</dt><dd id="sumTotal">-</dd></div>
+          <div><dt>Игроков</dt><dd id="sumPlayers">-</dd></div>
+        </dl>
+
+        <div class="share-box">
+          <span>Ваша доля</span>
+          <strong id="sumShare">-</strong>
+        </div>
+
+        <button type="button" class="cta" id="bookBtn">Подтвердить и скачать .ics</button>
+        <div class="status" id="statusMsg" role="status" aria-live="polite"></div>
+
+        <p class="foot-note">
+          Полное живое демо с бонусами и QR-пропуском:
+          <a href="https://mkonyakov.ru/demo/padel/" target="_blank" rel="noopener noreferrer">mkonyakov.ru/demo/padel</a>
+        </p>
+      </aside>
+    </section>
+  </main>
+  <script src="./widget.js" defer></script>
+</body>
+</html>
